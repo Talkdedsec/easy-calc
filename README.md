@@ -3,6 +3,8 @@
 <p align="center"><strong>English</strong> · <a href="README.tr.md">Türkçe</a></p>
 <p align="center"><a href="https://talkdedsec.github.io/easy-calc/">Open the calculator</a> · <a href="#getting-started">Get started</a> · <a href="#calculation-rules">Calculation rules</a></p>
 
+![Easy Calc: percentage tool and classic calculator, dark theme](docs/screenshot.png)
+
 # Easy Calc
 
 **Everyday calculations, made simple.** Percentages, discounts, increases and VAT in a focused interface, with instant answers.

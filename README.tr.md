@@ -3,6 +3,8 @@
 <p align="center"><a href="README.md">English</a> · <strong>Türkçe</strong></p>
 <p align="center"><a href="https://talkdedsec.github.io/easy-calc/">Hesap makinesini aç</a> · <a href="#kurulum">Kurulum</a> · <a href="#hesaplama-kuralları">Hesaplama kuralları</a></p>
 
+![Easy Calc: yüzde aracı ve klasik hesap makinesi, koyu tema](docs/screenshot.png)
+
 # Easy Calc
 
 **Günlük hesaplar artık çok kolay.** Yüzde, indirim, zam ve KDV hesaplarını sade bir arayüzde anında yap.
